@@ -7,7 +7,7 @@ name: deploy code to production
 
   #push:
    # branches:
-      - main
+ #     - main
       
 
 jobs:

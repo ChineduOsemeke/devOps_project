@@ -2,7 +2,7 @@ name: destroy my terraform resources
 
 
 #on:
-  workflow_dispatch:
+#  workflow_dispatch:
     
 
 jobs:
