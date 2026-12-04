@@ -18,14 +18,14 @@ variable "instance_type" {
 }
 variable "key_pair_name" {
     description = "The name of the key pair to use for the EC2 instance"
-    default = "new-key-pair"
+    default = "edu-key-pair"
 }
 variable "ec2_instance_name" {
     description = "The name of the EC2 instance"
-    default = "Small_Instance"
+    default = "new_Instance"
 }
 variable "instance_name" {
     description = "The name of the EC2 instance"
-    default = "Big_Instance"
+    default = "edu_Instance"
 }
 

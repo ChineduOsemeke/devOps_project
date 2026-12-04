@@ -6,7 +6,7 @@ variable "instance_type" {
     default = "t3.micro"
 }
 variable "key_pair_name" {
-    default = "new-key-pair"
+    default = "edu-key-pair"
 }
 
 variable "ec2_instance_name" {
@@ -14,5 +14,5 @@ variable "ec2_instance_name" {
 }
 
 variable "instance_name" {
-    default = "Big_Instance"
+    default = "edu_Instance"
 }
